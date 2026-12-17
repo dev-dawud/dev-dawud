@@ -33,7 +33,7 @@ turning theoretical concepts into practical C++ implementations.
 
 ## Experimental projects
 
-- [CAI](https://github.com/dev-dawud/CAI) — An experimental AI-oriented programming language and C++20 transpiler, primarily developed using AI coding agents.
+- [CAI](https://github.com/dev-dawud/CAI) - An experimental AI-oriented programming language and C++20 transpiler, primarily developed using AI coding agents.
 
 ## GitHub statistics
 
