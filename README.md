@@ -38,3 +38,9 @@ turning theoretical concepts into practical C++ implementations.
 ## GitHub statistics
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=dev-dawud&theme=dark&hide_border=true&include_all_commits=true)
+
+## Beyond programming
+
+Mathematics, philosophy and chess.
+
+[Personal website & technical blog](https://dev-dawud.github.io)
